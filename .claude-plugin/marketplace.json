@@ -10,13 +10,13 @@
   },
   "plugins": [
     {
-      "name": "solved",
-      "source": "./plugins/solved",
+      "name": "solved-legal",
+      "source": "./plugins/solved-legal",
       "description": "Search and read law and official guidance, with a link to every source."
     }
   ],
   "renames": {
-    "solved-legal": "solved",
-    "solved-tax-legal": "solved"
+    "solved": "solved-legal",
+    "solved-tax-legal": "solved-legal"
   }
 }

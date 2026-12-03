@@ -3,7 +3,7 @@
 Solved's plugins for tax and legal research. Each plugin connects an AI to
 Solved's library of law and official guidance at <https://solved.legal>.
 
-- [Solved Tax & Legal](https://github.com/solvedlegal/solved-plugins/tree/main/plugins/solved): the Solved connector and a
+- [Solved Tax & Legal](https://github.com/solvedlegal/solved-plugins/tree/main/plugins/solved-legal): the Solved connector and a
   research skill for Claude.
 
 This repository is published from Solved's own source repository; changes made
