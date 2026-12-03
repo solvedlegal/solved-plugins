@@ -1,0 +1,20 @@
+{
+  "name": "solved-tax-legal",
+  "displayName": "Solved Tax & Legal",
+  "version": "1.0.0",
+  "description": "Search and read law and official guidance, with a link to every source.",
+  "author": {
+    "name": "Solved Technologies Ltd",
+    "email": "support@solved.legal",
+    "url": "https://solved.legal"
+  },
+  "homepage": "https://solved.legal",
+  "repository": "https://github.com/solvedlegal/solved-plugins",
+  "license": "LicenseRef-Proprietary",
+  "keywords": ["tax", "law", "legal research", "official guidance"],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://solved.legal/docs/connect-claude",
+  "supportUrl": "https://solved.legal/docs/connect-claude",
+  "privacyPolicyUrl": "https://solved.legal/privacy",
+  "termsOfServiceUrl": "https://solved.legal/terms-of-service"
+}

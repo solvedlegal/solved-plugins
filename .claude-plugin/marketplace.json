@@ -1,16 +1,21 @@
 {
   "name": "solved",
   "owner": {
-    "name": "Solved"
+    "name": "Solved Technologies Ltd",
+    "email": "support@solved.legal",
+    "url": "https://solved.legal"
   },
   "metadata": {
-    "description": "Solved plugins for legal research."
+    "description": "Solved's plugins for tax and legal research."
   },
   "plugins": [
     {
-      "name": "solved-legal",
-      "source": "./plugins/solved-legal",
-      "description": "Research UK law using Solved's official sources."
+      "name": "solved-tax-legal",
+      "source": "./plugins/solved-tax-legal",
+      "description": "Search and read law and official guidance, with a link to every source."
     }
-  ]
+  ],
+  "renames": {
+    "solved-legal": "solved-tax-legal"
+  }
 }
